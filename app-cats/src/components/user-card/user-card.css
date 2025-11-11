@@ -1,0 +1,35 @@
+.user-card {
+  font-family: "Roboto", sans-serif;
+  border: 1px solid rgb(226, 226, 226);
+  box-shadow: 0 0 20px #c6c6c6;
+  border-radius: 8px;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+}
+
+.user-card img {
+  overflow: hidden;
+  border-radius: 100%;
+  border: 1px solid rgb(226, 226, 226);
+  width: 100px;
+  height: 100px;
+}
+
+.user-card .fav-button {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  cursor: pointer;
+}
+
+.user-card .del-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
